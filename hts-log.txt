@@ -1,0 +1,22 @@
+HTTrack3.49-2+htsswf+htsjava launched on Sat, 20 Dec 2025 14:26:03 at https://quizlead.digital/f/cie-01?fbclid=IwY2xjawOzuv9leHRuA2FlbQIxMABicmlkETF3OWdjQmRFYlFxR3ExSHZ6c3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEeiRMcFMEYyviDvIhfuqlaT86H72KVyhUuCtoQOR5kPoPKAdpPOu27goYsbkQ_aem_Dt8AGFattw7K5C-Q__ohQQ +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar
+(winhttrack -qwC2%Ps2u1%s%uN0%I0p3DaK0H0%kf2A25000%f#f -F "Mozilla/4.5 (compatible; HTTrack 3.0x; Windows 98)" -%F "<!-- Mirrored from %s%s by HTTrack Website Copier/3.x [XR&CO'2014], %s -->" -%l "pt, en, *" https://quizlead.digital/f/cie-01?fbclid=IwY2xjawOzuv9leHRuA2FlbQIxMABicmlkETF3OWdjQmRFYlFxR3ExSHZ6c3J0YwZhcHBfaWQPNTQxNjM5NDkzODg5MDI1AAEeiRMcFMEYyviDvIhfuqlaT86H72KVyhUuCtoQOR5kPoPKAdpPOu27goYsbkQ_aem_Dt8AGFattw7K5C-Q__ohQQ -O1 "C:\Users\usuario\Desktop\QUIZ" +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -mime:application/foobar )
+
+Information, Warnings and Errors reported for this mirror:
+note:	the hts-log.txt file, and hts-cache folder, may contain sensitive information,
+	such as username/password authentication for websites mirrored in this project
+	do not share these files/folders if you want these information to remain private
+
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/f/signals/config/ (from https://connect.facebook.net/en_US/fbevents.js)
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/f/t (from https://connect.facebook.net/en_US/fbevents.js)
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/f/e (from https://connect.facebook.net/en_US/fbevents.js)
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/f/signals/plugins/ (from https://connect.facebook.net/en_US/fbevents.js)
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/f/schema.org/ (from https://connect.facebook.net/en_US/fbevents.js)
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/f/t.resolvedLink (from https://connect.facebook.net/en_US/fbevents.js)
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/f/o (from https://connect.facebook.net/en_US/fbevents.js)
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/signals/iwl.js (from https://connect.facebook.net/en_US/fbevents.js)
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/signals/iwl.js?pixel_id= (from https://connect.facebook.net/en_US/fbevents.js)
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/f/r.dl (from https://connect.facebook.net/en_US/fbevents.js)
+14:26:15	Error: 	"Not Found" (404) at link https://quizlead.digital/f/r.rl (from https://connect.facebook.net/en_US/fbevents.js)
+
+HTTrack Website Copier/3.49-2 mirror complete in 12 seconds : 27 links scanned, 15 files written (1536403 bytes overall) [1260753 bytes received at 105062 bytes/sec], 518019 bytes transferred using HTTP compression in 16 files, ratio 24%, 5.4 requests per connection
+(11 errors, 0 warnings, 0 messages)
